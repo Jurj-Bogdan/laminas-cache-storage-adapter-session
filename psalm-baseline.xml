@@ -57,6 +57,9 @@
       <code><![CDATA[$value]]></code>
       <code><![CDATA[$value]]></code>
     </MixedAssignment>
+    <TypeDoesNotContainType>
+      <code><![CDATA[$prefix === '']]></code>
+    </TypeDoesNotContainType>
     <UnusedForeachValue>
       <code><![CDATA[$item]]></code>
     </UnusedForeachValue>

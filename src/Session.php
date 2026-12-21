@@ -95,7 +95,6 @@ final class Session extends AbstractAdapter implements
      */
     public function clearByPrefix(string $prefix): bool
     {
-        /** @psalm-suppress TypeDoesNotContainType To prevent deleting unexpected keys, we should double validate */
         if ($prefix === '') {
             throw new Exception\InvalidArgumentException('No prefix given');
         }
